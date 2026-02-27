@@ -1,0 +1,162 @@
+.root {
+  -fx-font-family: "Segoe UI";
+  -fx-base: #0d0f14;
+  -fx-background: #0d0f14;
+}
+
+.glass-card {
+  -fx-background-color: rgba(15, 18, 25, 0.92);
+  -fx-background-radius: 16;
+  -fx-border-color: rgba(31, 36, 48, 0.95);
+  -fx-border-radius: 16;
+  -fx-border-width: 1;
+}
+
+.card {
+  -fx-background-color: #0f141d;
+  -fx-background-radius: 14;
+  -fx-border-color: #1f2430;
+  -fx-border-radius: 14;
+  -fx-border-width: 1;
+}
+
+.title {
+  -fx-text-fill: #e9eefc;
+  -fx-font-size: 22px;
+  -fx-font-weight: 700;
+}
+
+.subtitle {
+  -fx-text-fill: #aab3c5;
+  -fx-font-size: 13px;
+}
+
+.label-muted {
+  -fx-text-fill: #8791a6;
+}
+
+.btn {
+  -fx-background-radius: 12;
+  -fx-border-radius: 12;
+  -fx-border-width: 1;
+  -fx-border-color: #2a3344;
+  -fx-background-color: #1b2230;
+  -fx-text-fill: #e6e6e6;
+  -fx-padding: 10 14 10 14;
+}
+
+.btn:pressed {
+  -fx-background-color: #344663;
+}
+
+.btn-start {
+  -fx-border-color: #2a5b3d;
+  -fx-background-color: #1f3a2b;
+}
+
+.btn-stop {
+  -fx-border-color: #5b2a2a;
+  -fx-background-color: #3a1f1f;
+}
+
+.text-area,
+.text-area .content {
+  -fx-background-color: #0b0e14;
+  -fx-background-radius: 12;
+  -fx-border-radius: 12;
+  -fx-border-color: #1f2430;
+  -fx-border-width: 1;
+  -fx-text-fill: #e9eefc;
+}
+
+.progress-bar .track {
+  -fx-background-color: #121827;
+  -fx-background-radius: 10;
+}
+.progress-bar .bar {
+  -fx-background-insets: 0;
+  -fx-background-radius: 10;
+  -fx-background-color: #3b82f6;
+}
+
+.root {
+  -fx-font-family: "Segoe UI";
+  -fx-base: #0d0f14;
+  -fx-background: #0d0f14;
+}
+
+.glass-card {
+  -fx-background-color: rgba(15, 18, 25, 0.92);
+  -fx-background-radius: 16;
+  -fx-border-color: rgba(31, 36, 48, 0.95);
+  -fx-border-radius: 16;
+  -fx-border-width: 1;
+}
+
+.card {
+  -fx-background-color: #0f141d;
+  -fx-background-radius: 14;
+  -fx-border-color: #1f2430;
+  -fx-border-radius: 14;
+  -fx-border-width: 1;
+}
+
+.title {
+  -fx-text-fill: #e9eefc;
+  -fx-font-size: 22px;
+  -fx-font-weight: 700;
+}
+
+.subtitle {
+  -fx-text-fill: #aab3c5;
+  -fx-font-size: 13px;
+}
+
+.label-muted {
+  -fx-text-fill: #8791a6;
+}
+
+.btn {
+  -fx-background-radius: 12;
+  -fx-border-radius: 12;
+  -fx-border-width: 1;
+  -fx-border-color: #2a3344;
+  -fx-background-color: #1b2230;
+  -fx-text-fill: #e6e6e6;
+  -fx-padding: 10 14 10 14;
+}
+
+.btn:pressed {
+  -fx-background-color: #344663;
+}
+
+.btn-start {
+  -fx-border-color: #2a5b3d;
+  -fx-background-color: #1f3a2b;
+}
+
+.btn-stop {
+  -fx-border-color: #5b2a2a;
+  -fx-background-color: #3a1f1f;
+}
+
+.text-area,
+.text-area .content {
+  -fx-background-color: #0b0e14;
+  -fx-background-radius: 12;
+  -fx-border-radius: 12;
+  -fx-border-color: #1f2430;
+  -fx-border-width: 1;
+  -fx-text-fill: #e9eefc;
+}
+
+.progress-bar .track {
+  -fx-background-color: #121827;
+  -fx-background-radius: 10;
+}
+.progress-bar .bar {
+  -fx-background-insets: 0;
+  -fx-background-radius: 10;
+  -fx-background-color: #3b82f6;
+}
+

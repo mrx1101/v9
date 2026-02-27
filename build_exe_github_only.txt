@@ -1,0 +1,18 @@
+This project is designed to build on GitHub Actions.
+
+Upload to GitHub, then:
+Actions -> "Build Windows EXE (JavaFX)" -> Run workflow
+
+Artifacts:
+- OrrabLocalization-windows-exe (Installer EXE)
+- OrrabLocalization-runtime-image (Portable zip)
+
+This project is designed to build on GitHub Actions.
+
+Upload to GitHub, then:
+Actions -> "Build Windows EXE (JavaFX)" -> Run workflow
+
+Artifacts:
+- OrrabLocalization-windows-exe (Installer EXE)
+- OrrabLocalization-runtime-image (Portable zip)
+
