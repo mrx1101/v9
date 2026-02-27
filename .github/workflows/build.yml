@@ -1,0 +1,106 @@
+name: Build Windows EXE (JavaFX)
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+
+      - name: Build runtime image (jlink)
+        run: mvn -B -DskipTests clean package javafx:jlink
+
+      - name: Install WiX Toolset (for jpackage exe)
+        run: choco install wixtoolset -y
+
+      - name: Build EXE (jpackage)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          New-Item -ItemType Directory -Force -Path "target\jpackage" | Out-Null
+          jpackage --type exe `
+            --name "OrrabLocalization" `
+            --app-version "${{ github.ref_name }}" `
+            --module "com.orrab.localization/com.orrab.localization.MainApp" `
+            --runtime-image ".\target\runtime-image" `
+            --dest ".\target\jpackage" `
+            --win-shortcut --win-menu --win-dir-chooser
+
+      - name: Upload EXE artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: OrrabLocalization-windows-exe
+          path: target/jpackage/*.exe
+
+      - name: Upload portable runtime image zip
+        uses: actions/upload-artifact@v4
+        with:
+          name: OrrabLocalization-runtime-image
+          path: target/runtime-image.zip
+
+name: Build Windows EXE (JavaFX)
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+
+      - name: Build runtime image (jlink)
+        run: mvn -B -DskipTests clean package javafx:jlink
+
+      - name: Install WiX Toolset (for jpackage exe)
+        run: choco install wixtoolset -y
+
+      - name: Build EXE (jpackage)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          New-Item -ItemType Directory -Force -Path "target\jpackage" | Out-Null
+          jpackage --type exe `
+            --name "OrrabLocalization" `
+            --app-version "${{ github.ref_name }}" `
+            --module "com.orrab.localization/com.orrab.localization.MainApp" `
+            --runtime-image ".\target\runtime-image" `
+            --dest ".\target\jpackage" `
+            --win-shortcut --win-menu --win-dir-chooser
+
+      - name: Upload EXE artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: OrrabLocalization-windows-exe
+          path: target/jpackage/*.exe
+
+      - name: Upload portable runtime image zip
+        uses: actions/upload-artifact@v4
+        with:
+          name: OrrabLocalization-runtime-image
+          path: target/runtime-image.zip
+
